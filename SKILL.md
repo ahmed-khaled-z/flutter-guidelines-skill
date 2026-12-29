@@ -1,6 +1,7 @@
 ---
 name: flutter-guidelines
 description: House rules for writing Flutter apps with clean architecture, Cubit, get_it, Dio and easy_localization, with a tested example app. Use when creating, changing or reviewing Flutter or Dart app code - a new project, feature, screen, Cubit, repository, API call, sign-in or session, navigation, translation, or tests - and when fixing security or performance problems in a Flutter app.
+license: MIT
 ---
 
 # Flutter guidelines
