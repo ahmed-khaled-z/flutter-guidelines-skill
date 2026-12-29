@@ -1,0 +1,18 @@
+{
+  "products": {
+    "title": "Products",
+    "empty": "No products"
+  },
+  "common": {
+    "search": "Search",
+    "retry": "Try again",
+    "refresh": "Refresh",
+    "load_more": "Load more"
+  },
+  "errors": {
+    "network": "No internet connection",
+    "session_expired": "Your session ended. Sign in again.",
+    "forbidden": "You don't have access",
+    "unknown": "Something went wrong. Try again."
+  }
+}
